@@ -184,8 +184,7 @@ export const BlogPage: React.FC = () => {
 
             {/* Main Headline */}
             <h1 className="font-serif text-4xl leading-[1.15] font-bold text-white sm:text-5xl lg:text-6xl">
-              Insights for Better
-              <br />
+              Insights for Better <br />
               Spaces &amp; Better Living
             </h1>
 

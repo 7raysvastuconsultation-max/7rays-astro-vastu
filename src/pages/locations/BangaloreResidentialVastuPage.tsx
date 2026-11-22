@@ -184,8 +184,7 @@ export const BangaloreResidentialVastuPage: React.FC = () => {
             </div>
 
             <h1 className="font-serif text-3xl leading-tight font-bold text-white sm:text-5xl lg:text-6xl">
-              Residential Vastu
-              <br />
+              Residential Vastu <br />
               <span className="bg-gradient-to-r from-amber-400 via-amber-200 to-amber-500 bg-clip-text text-transparent">
                 Consultant in Bangalore
               </span>

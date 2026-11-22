@@ -274,8 +274,7 @@ export const ResidentialVastuPage: React.FC = () => {
 
             {/* Main Headline */}
             <h1 className="font-serif text-4xl leading-[1.12] font-bold text-white sm:text-5xl lg:text-6xl">
-              Residential Vastu Consultation
-              <br />
+              Residential Vastu Consultation <br />
               <span className="bg-gradient-to-r from-amber-400 via-amber-200 to-amber-500 bg-clip-text text-transparent">
                 Harmonious Homes &amp; Brighter Lives
               </span>

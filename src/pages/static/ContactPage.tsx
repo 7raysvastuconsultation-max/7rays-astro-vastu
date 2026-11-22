@@ -154,8 +154,7 @@ export const ContactPage: React.FC = () => {
 
             {/* Main Headline */}
             <h1 className="font-serif text-4xl leading-[1.15] font-bold text-white sm:text-5xl lg:text-6xl">
-              Let&apos;s Create a
-              <br />
+              Let&apos;s Create a <br />
               Harmonious Space Together.
             </h1>
 
