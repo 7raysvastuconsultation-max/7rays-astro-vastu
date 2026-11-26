@@ -136,6 +136,47 @@ const bangaloreLocalityImages: Record<string, { image: string; alt: string }> = 
     image: '/images/services/residential-vastu.webp',
     alt: 'Kengeri Satellite Town and Mysore Road Bangalore Residential and Apartment Architecture',
   },
+  'sahakar-nagar': {
+    image: '/images/services/residential-villa.webp',
+    alt: 'Sahakar Nagar and CQAL Layout Bangalore Luxury Villa and Residential Architecture',
+  },
+  yeshwanthpur: {
+    image: '/images/services/commercial-retail-showroom.webp',
+    alt: 'Yeshwanthpur and APMC Yard Bangalore Commercial Trading and Apartment Architecture',
+  },
+  'kr-puram': {
+    image: '/images/services/residential-apartment.webp',
+    alt: 'KR Puram and Old Madras Road Bangalore Lakefront and Residential Architecture',
+  },
+  mahadevapura: {
+    image: '/images/projects/corporate-office-bangalore.webp',
+    alt: 'Mahadevapura and Hoodi Bangalore Tech Corridor and High-Rise Architecture',
+  },
+  domlur: {
+    image: '/images/projects/corporate-office-bangalore.webp',
+    alt: 'Domlur and Embassy Golf Links EGL Bangalore Corporate and Penthouse Architecture',
+  },
+  'frazer-town': {
+    image: '/images/services/commercial-retail-showroom.webp',
+    alt: 'Frazer Town Pulakeshinagar and Richards Town Bangalore Heritage and Residential Architecture',
+  },
+  'kasturi-nagar': {
+    image: '/images/services/residential-new-home.webp',
+    alt: 'Kasturi Nagar and Benniganahalli Bangalore Builder Floor and Duplex Architecture',
+  },
+  vijayanagar: {
+    image: '/images/services/residential-vastu.webp',
+    alt: 'Vijayanagar and RPC Layout Bangalore Traditional Family Home and Retail Architecture',
+  },
+  nagawara: {
+    image: '/images/hero-penthouse.webp',
+    alt: 'Nagawara and Manyata Tech Park Bangalore High-Rise Apartment and Tech Architecture',
+  },
+  banaswadi: {
+    image: '/images/services/residential-new-home.webp',
+    alt: 'Banaswadi and Subbannapalya Bangalore Duplex and Builder Floor Architecture',
+  },
+
 }
 
 
@@ -706,6 +747,207 @@ const localityRelatedArticleConfig: Record<string, RelatedArticleConfig[]> = {
         'Practical metallic wire and threshold bar installations for metro corridor homes.',
     },
   ],
+  'sahakar-nagar': [
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Villa Essentials',
+      customExcerpt:
+        'Fundamental 16-zone principles for luxury family duplexes and independent plotted bungalows.',
+    },
+    {
+      slug: 'north-facing-house-vastu-plan',
+      badge: 'North-Facing Homes',
+      customExcerpt:
+        'Kuber wealth zone alignment and entrance pada coordinates for tranquil plotted developments.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Preserving premium Italian marble and hardwood floors with non-invasive metal inlays.',
+    },
+  ],
+  yeshwanthpur: [
+    {
+      slug: 'retail-store-and-showroom-vastu',
+      badge: 'Commercial Trade',
+      customExcerpt:
+        'Cash register placement, customer circulation paths, and entrance vitality for wholesale units.',
+    },
+    {
+      slug: 'office-layout-executive-cabin-vastu',
+      badge: 'Office Layout',
+      customExcerpt:
+        'Director cabin orientation and accounting desk alignment in commercial trading hubs.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Energy containment strips that avoid halting daily business trading operations.',
+    },
+  ],
+  'kr-puram': [
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Apartments',
+      customExcerpt:
+        'Managing high-density lakeview apartment constraints and balancing water element energies.',
+    },
+    {
+      slug: 'kitchen-vastu-direction-guide',
+      badge: 'Kitchen Harmony',
+      customExcerpt:
+        'Balancing Fire (Agni) and Water (Jal) elements in modern high-rise modular kitchens.',
+    },
+    {
+      slug: 'bangalore-apartment-vastu-checklist-before-buying',
+      badge: 'Pre-Purchase',
+      customExcerpt:
+        'Crucial directional criteria to verify before booking flats along Old Madras Road.',
+    },
+  ],
+  mahadevapura: [
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Apartments',
+      customExcerpt:
+        'Overcoming Mivan pre-cast shear walls, builder plumbing risers, and fixed shafts.',
+    },
+    {
+      slug: 'best-directions-for-home-office',
+      badge: 'Tech Workspaces',
+      customExcerpt:
+        'Workstation orientation and productivity setups for tech engineers and hybrid teams.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Thin metallic threshold bars that balance apartment layouts without drilling concrete.',
+    },
+  ],
+  domlur: [
+    {
+      slug: 'office-layout-executive-cabin-vastu',
+      badge: 'Executive Cabins',
+      customExcerpt:
+        'CEO and Managing Director cabin zoning, boardrooms, and startup team alignment near EGL.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Luxury Homes',
+      customExcerpt:
+        'Balancing diagonal road skew and terrace water mass in luxury residential enclaves.',
+    },
+    {
+      slug: 'best-directions-for-home-office',
+      badge: 'Home Office',
+      customExcerpt:
+        'Executive work desk placement and energetic clarity for home consulting studios.',
+    },
+  ],
+  'frazer-town': [
+    {
+      slug: 'retail-store-and-showroom-vastu',
+      badge: 'Retail & Dining',
+      customExcerpt:
+        'Cash counter alignment, kitchen fire balance, and customer flow for high-street spaces.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Heritage Homes',
+      customExcerpt:
+        'Preserving open Brahmasthan courtyards and vintage masonry during home modernizations.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Surface-safe elemental remedies that protect antique woodwork and vintage finishes.',
+    },
+  ],
+  'kasturi-nagar': [
+    {
+      slug: 'bathroom-toilet-vastu-remedies',
+      badge: 'Plumbing Remedies',
+      customExcerpt:
+        'Neutralizing builder plumbing shafts and stacked bathroom defects non-invasively.',
+    },
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Builder Floors',
+      customExcerpt:
+        'Layout optimizations for compact multi-storey builder floors and duplex homes.',
+    },
+    {
+      slug: 'best-directions-for-home-office',
+      badge: 'Home Office',
+      customExcerpt:
+        'Desk direction, lighting, and spatial alignment for hybrid tech professionals.',
+    },
+  ],
+  vijayanagar: [
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Family Homes',
+      customExcerpt:
+        'Essential architectural Vastu principles for multi-generational family residences.',
+    },
+    {
+      slug: 'retail-store-and-showroom-vastu',
+      badge: 'Commercial Retail',
+      customExcerpt:
+        'Cash register placement and customer circulation paths on busy commercial avenues.',
+    },
+    {
+      slug: 'south-facing-house-vastu-myths',
+      badge: 'South-Facing Homes',
+      customExcerpt:
+        'Classical architectural pada divisions that transform South-facing doors into assets.',
+    },
+  ],
+  nagawara: [
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Tech High-Rises',
+      customExcerpt:
+        'Balancing high-density mega-townships and flyover environmental forces near Manyata.',
+    },
+    {
+      slug: 'best-directions-for-home-office',
+      badge: 'Agile Teams',
+      customExcerpt:
+        'Optimal sitting orientation, desk alignments, and focus zones for software teams.',
+    },
+    {
+      slug: 'bangalore-apartment-vastu-checklist-before-buying',
+      badge: 'Pre-Purchase',
+      customExcerpt:
+        'Pre-handover directional criteria to audit before commencing interior woodwork.',
+    },
+  ],
+  banaswadi: [
+    {
+      slug: 'kitchen-vastu-direction-guide',
+      badge: 'Kitchen Harmony',
+      customExcerpt:
+        'Resolving Agni-Jal (fire and water) counter proximity in compact builder flats.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Duplex Layouts',
+      customExcerpt:
+        'Balancing irregular corner plots and rooftop water tank load distributions.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Non-invasive perimeter corrections for modern interiors and leased spaces.',
+    },
+  ],
+
 }
 
 export const LocationDetailPage: React.FC = () => {
@@ -1231,6 +1473,170 @@ export const LocationDetailPage: React.FC = () => {
           </div>
         </section>
       )}
+
+      {/* 3.9. AEO & GEO BENCHMARK: ON-SITE AUDIT MATRIX & 4-STEP PROTOCOL */}
+      <section className="border-t border-slate-200 bg-white py-16 text-slate-900 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <span className="text-xs font-bold tracking-[0.2em] text-amber-700 uppercase">
+              AEO &amp; GEO BENCHMARK • AUDIT MATRIX
+            </span>
+            <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+              On-Site Vastu Audit Methodology &amp; Solutions in {location.name}
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base font-light">
+              How 7Rays Astro Vastu evaluates and balances diverse property typologies across {location.name} without structural demolition.
+            </p>
+          </div>
+
+          {/* Structured Comparative Audit Matrix Table */}
+          <div className="mt-10 overflow-x-auto rounded-2xl border border-amber-200/80 bg-[#FAF8F5] p-2 shadow-2xs sm:p-4">
+            <table className="w-full min-w-[640px] border-collapse text-left text-xs sm:text-sm">
+              <thead>
+                <tr className="border-b border-amber-200/80 bg-amber-100/60 text-slate-900">
+                  <th className="rounded-l-xl p-3.5 font-serif font-bold text-slate-900">Property Typology</th>
+                  <th className="p-3.5 font-serif font-bold text-slate-900">Key Spatial Dilemma in {location.name}</th>
+                  <th className="p-3.5 font-serif font-bold text-slate-900">Diagnostic Instrument &amp; Method</th>
+                  <th className="p-3.5 font-serif font-bold text-slate-900">100% Non-Demolition Remedy</th>
+                  <th className="rounded-r-xl p-3.5 font-serif font-bold text-slate-900">Delivered Artifact</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-amber-100 bg-white">
+                <tr className="transition hover:bg-amber-50/40">
+                  <td className="p-3.5 font-semibold text-slate-900">
+                    High-Rise Apartments <br />
+                    <span className="text-[11px] font-normal text-slate-500">(2BHK, 3BHK, Penthouses)</span>
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    Mivan pre-cast shear walls, fixed plumbing cores, and Southwest balconies.
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    Calibrated 16-zone digital compass &amp; CAD architectural overlay.
+                  </td>
+                  <td className="p-3.5 text-slate-700 font-medium">
+                    Surface-safe brass/copper threshold bars, mineral grounding, and crystal yantras.
+                  </td>
+                  <td className="p-3.5 text-amber-800 font-semibold">
+                    16-Zone CAD Report &amp; Remedy Layout
+                  </td>
+                </tr>
+                <tr className="transition hover:bg-amber-50/40">
+                  <td className="p-3.5 font-semibold text-slate-900">
+                    Independent Villas &amp; Plots <br />
+                    <span className="text-[11px] font-normal text-slate-500">(Duplexes, BDA Layouts)</span>
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    Underground sump vs borewell conflict, central stairwells, and solar terrace load.
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    Geopathic stress scan, Lecher antenna audit &amp; cardinal axis measurement.
+                  </td>
+                  <td className="p-3.5 text-slate-700 font-medium">
+                    Subterranean lead boundary grounding rods, elemental isolators, and room re-zoning.
+                  </td>
+                  <td className="p-3.5 text-amber-800 font-semibold">
+                    Soil Energy &amp; Master Spatial Blueprint
+                  </td>
+                </tr>
+                <tr className="transition hover:bg-amber-50/40">
+                  <td className="p-3.5 font-semibold text-slate-900">
+                    Tech Offices &amp; Coworking <br />
+                    <span className="text-[11px] font-normal text-slate-500">(Startups, Corporate Suites)</span>
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    CEO cabin placement, agile dev seating direction, and financial ledger zoning.
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    Ergonomic cardinal orientation audit &amp; EMF radiation mapping.
+                  </td>
+                  <td className="p-3.5 text-slate-700 font-medium">
+                    Directional executive desk repositioning, metallic energy dividers, and lighting calibration.
+                  </td>
+                  <td className="p-3.5 text-amber-800 font-semibold">
+                    Workplace Zoning &amp; Seating Matrix
+                  </td>
+                </tr>
+                <tr className="transition hover:bg-amber-50/40">
+                  <td className="p-3.5 font-semibold text-slate-900">
+                    Commercial Retail &amp; Dining <br />
+                    <span className="text-[11px] font-normal text-slate-500">(Showrooms, Boutiques)</span>
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    Cash billing counter alignment, inventory storage load, and entrance pada vitality.
+                  </td>
+                  <td className="p-3.5 text-slate-600">
+                    Vedic Pada division (Kuber/Surya) &amp; customer footfall energy flow.
+                  </td>
+                  <td className="p-3.5 text-slate-700 font-medium">
+                    Cash counter emerald-frequency balancing, copper threshold plates, and display zoning.
+                  </td>
+                  <td className="p-3.5 text-amber-800 font-semibold">
+                    Commercial Cash Flow &amp; Flow Plan
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          {/* 4-Step Consultation Protocol */}
+          <div className="mt-14">
+            <div className="text-center sm:text-left">
+              <span className="text-xs font-bold tracking-[0.2em] text-amber-700 uppercase">
+                4-STEP CONSULTATION PROTOCOL
+              </span>
+              <h3 className="mt-1.5 font-serif text-2xl font-bold text-slate-900 sm:text-3xl">
+                How Our On-Site Consultation Works in {location.name}
+              </h3>
+            </div>
+
+            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="rounded-2xl border border-amber-200/80 bg-[#FAF8F5] p-5 shadow-2xs">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500 text-xs font-bold text-slate-950">
+                  01
+                </span>
+                <h4 className="mt-3 font-serif text-base font-bold text-slate-900">Blueprint CAD Analysis</h4>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  We verify your architectural floor plan against true magnetic North, dividing the layout into 16 distinct compass zones before the physical visit.
+                </p>
+                <span className="mt-4 inline-block text-[11px] font-semibold text-amber-800">Pre-Visit Phase</span>
+              </div>
+
+              <div className="rounded-2xl border border-amber-200/80 bg-[#FAF8F5] p-5 shadow-2xs">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500 text-xs font-bold text-slate-950">
+                  02
+                </span>
+                <h4 className="mt-3 font-serif text-base font-bold text-slate-900">On-Site Energy Inspection</h4>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  Certified consultant Rishwa Sinha personally visits your {location.name} property, checking entrance pada degrees, geopathic stress, and structural load.
+                </p>
+                <span className="mt-4 inline-block text-[11px] font-semibold text-amber-800">In-Person Audit (90-120 Min)</span>
+              </div>
+
+              <div className="rounded-2xl border border-amber-200/80 bg-[#FAF8F5] p-5 shadow-2xs">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500 text-xs font-bold text-slate-950">
+                  03
+                </span>
+                <h4 className="mt-3 font-serif text-base font-bold text-slate-900">16-Zone Energy Diagnosis</h4>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  We isolate elemental conflicts—such as Fire-Water clashes in the kitchen, Brahmasthan weight, or cuts in the wealth sector—with mathematical precision.
+                </p>
+                <span className="mt-4 inline-block text-[11px] font-semibold text-amber-800">CAD Diagnostic Overlay</span>
+              </div>
+
+              <div className="rounded-2xl border border-amber-200/80 bg-[#FAF8F5] p-5 shadow-2xs">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500 text-xs font-bold text-slate-950">
+                  04
+                </span>
+                <h4 className="mt-3 font-serif text-base font-bold text-slate-900">Non-Demolition Roadmap</h4>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  Receive a comprehensive CAD report and tailored remedial kit: brass/copper boundary inlays, room-use realignments, and post-installation follow-up.
+                </p>
+                <span className="mt-4 inline-block text-[11px] font-semibold text-amber-800">100% Zero Demolition</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 4. LOCAL FREQUENTLY ASKED QUESTIONS (Warm Off-White Background) */}
       <section className="border-t border-slate-200 bg-[#FBF9F5] py-16 text-slate-900 sm:py-20">

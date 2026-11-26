@@ -724,6 +724,66 @@ export const BangaloreMasterPage: React.FC = () => {
               >
                 Kengeri &amp; Mysore Road Corridor
               </Link>
+              <Link
+                to="/locations/sahakar-nagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Sahakar Nagar &amp; CQAL Layout
+              </Link>
+              <Link
+                to="/locations/yeshwanthpur/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Yeshwanthpur &amp; APMC Yard
+              </Link>
+              <Link
+                to="/locations/kr-puram/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                KR Puram &amp; Old Madras Road
+              </Link>
+              <Link
+                to="/locations/mahadevapura/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Mahadevapura &amp; Hoodi Tech Belt
+              </Link>
+              <Link
+                to="/locations/domlur/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Domlur &amp; Embassy Golf Links (EGL)
+              </Link>
+              <Link
+                to="/locations/frazer-town/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Frazer Town &amp; Pulakeshinagar
+              </Link>
+              <Link
+                to="/locations/kasturi-nagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Kasturi Nagar &amp; Benniganahalli
+              </Link>
+              <Link
+                to="/locations/vijayanagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Vijayanagar &amp; RPC Layout
+              </Link>
+              <Link
+                to="/locations/nagawara/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Nagawara &amp; Manyata Tech Park
+              </Link>
+              <Link
+                to="/locations/banaswadi/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Banaswadi &amp; Subbannapalya
+              </Link>
             </div>
           </div>
         </div>
