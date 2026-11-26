@@ -676,6 +676,54 @@ export const BangaloreMasterPage: React.FC = () => {
               >
                 Kanakapura Road (Konanakunte &amp; Metro Belt)
               </Link>
+              <Link
+                to="/locations/jp-nagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                JP Nagar (Phases 1–9 &amp; Dollars Colony)
+              </Link>
+              <Link
+                to="/locations/rajajinagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Rajajinagar &amp; Dr. Rajkumar Road
+              </Link>
+              <Link
+                to="/locations/hennur-road/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Hennur Road &amp; Bagalur Corridor
+              </Link>
+              <Link
+                to="/locations/cv-raman-nagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                CV Raman Nagar &amp; Kaggadasapura
+              </Link>
+              <Link
+                to="/locations/peenya/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Peenya Industrial Area &amp; Tumkur Road
+              </Link>
+              <Link
+                to="/locations/sadashivanagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Sadashivanagar &amp; RMV Extension
+              </Link>
+              <Link
+                to="/locations/devanahalli/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Devanahalli &amp; Airport City
+              </Link>
+              <Link
+                to="/locations/kengeri/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Kengeri &amp; Mysore Road Corridor
+              </Link>
             </div>
           </div>
         </div>

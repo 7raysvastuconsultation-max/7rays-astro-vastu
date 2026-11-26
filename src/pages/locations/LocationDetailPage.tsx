@@ -104,6 +104,38 @@ const bangaloreLocalityImages: Record<string, { image: string; alt: string }> = 
     image: '/images/services/residential-apartment.webp',
     alt: 'Kanakapura Road Metro Corridor Bangalore Gated Community Architecture',
   },
+  'jp-nagar': {
+    image: '/images/services/residential-villa.webp',
+    alt: 'JP Nagar and Dollars Colony Bangalore Luxury Bungalow and Residential Architecture',
+  },
+  rajajinagar: {
+    image: '/images/services/commercial-retail-showroom.webp',
+    alt: 'Rajajinagar and Dr. Rajkumar Road Bangalore Commercial Showroom and Corporate Architecture',
+  },
+  'hennur-road': {
+    image: '/images/services/residential-apartment.webp',
+    alt: 'Hennur Road and Bagalur Airport Corridor Bangalore High-Rise Apartment Architecture',
+  },
+  'cv-raman-nagar': {
+    image: '/images/projects/corporate-office-bangalore.webp',
+    alt: 'CV Raman Nagar and Bagmane Tech Park Bangalore Tech Residential and Office Architecture',
+  },
+  peenya: {
+    image: '/images/services/industrial-vastu.webp',
+    alt: 'Peenya Industrial Area and Tumkur Road Bangalore Manufacturing and Warehouse Architecture',
+  },
+  sadashivanagar: {
+    image: '/images/hero-penthouse.webp',
+    alt: 'Sadashivanagar and RMV Extension Bangalore Luxury Heritage Bungalow and Estate Architecture',
+  },
+  devanahalli: {
+    image: '/images/services/residential-new-home.webp',
+    alt: 'Devanahalli and Airport City Bangalore Plotted Layout and Luxury Villa Architecture',
+  },
+  kengeri: {
+    image: '/images/services/residential-vastu.webp',
+    alt: 'Kengeri Satellite Town and Mysore Road Bangalore Residential and Apartment Architecture',
+  },
 }
 
 
@@ -514,6 +546,166 @@ const localityRelatedArticleConfig: Record<string, RelatedArticleConfig[]> = {
         'Non-invasive perimeter corrections for modern interiors along the Green Line corridor.',
     },
   ],
+  'jp-nagar': [
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Homeowner Essentials',
+      customExcerpt:
+        'Fundamental 16-zone principles for multi-generational bungalows and independent duplexes.',
+    },
+    {
+      slug: 'master-bedroom-vastu-guidelines',
+      badge: 'Bedrooms',
+      customExcerpt:
+        'Anchoring Southwest stability, bed placements, and head-sleeping orientations.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Preserving premium Italian marble and granite flooring with non-invasive metal inlays.',
+    },
+  ],
+  rajajinagar: [
+    {
+      slug: 'retail-store-and-showroom-vastu',
+      badge: 'Commercial Retail',
+      customExcerpt:
+        'Cash register placement, customer circulation paths, and entrance pada alignment.',
+    },
+    {
+      slug: 'office-layout-executive-cabin-vastu',
+      badge: 'Corporate Cabins',
+      customExcerpt:
+        'Leadership seating, CEO cabin orientation, and board room alignments along Dr. Rajkumar Road.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Energy containment strips that avoid halting daily commercial showroom operations.',
+    },
+  ],
+  'hennur-road': [
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Apartments',
+      customExcerpt:
+        'Navigating Mivan pre-cast shear walls, builder plumbing stacks, and diagonal axis skew.',
+    },
+    {
+      slug: 'bangalore-apartment-vastu-checklist-before-buying',
+      badge: 'Pre-Purchase',
+      customExcerpt:
+        'Critical directional criteria to inspect before finalizing builder flat bookings.',
+    },
+    {
+      slug: 'best-directions-for-home-office',
+      badge: 'Home Office',
+      customExcerpt:
+        'Workstation orientations and lighting setups for tech professionals along the airport corridor.',
+    },
+  ],
+  'cv-raman-nagar': [
+    {
+      slug: 'best-directions-for-home-office',
+      badge: 'Home Office',
+      customExcerpt:
+        'Ergonomic desk positioning facing North/East and EMF radiation balancing for tech engineers.',
+    },
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Apartments',
+      customExcerpt:
+        'Layout optimizations for mid-rise flats and compact 2BHK/3BHK builder floors.',
+    },
+    {
+      slug: 'bathroom-toilet-vastu-remedies',
+      badge: 'Bathroom Remedies',
+      customExcerpt:
+        'Neutralizing builder plumbing shafts and central Brahmasthan toilet defects non-invasively.',
+    },
+  ],
+  peenya: [
+    {
+      slug: 'factory-machinery-and-raw-material-vastu',
+      badge: 'Industrial Plant',
+      customExcerpt:
+        'Heavy CNC machinery tonnage zoning, transformer placement, and inventory dispatch flow.',
+    },
+    {
+      slug: 'office-layout-executive-cabin-vastu',
+      badge: 'Executive Cabins',
+      customExcerpt:
+        'Factory managing director seating and administrative cabin alignment in industrial sheds.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Industrial-grade energy boundary plates that calibrate energy without production downtime.',
+    },
+  ],
+  sadashivanagar: [
+    {
+      slug: 'master-bedroom-vastu-guidelines',
+      badge: 'Master Suite',
+      customExcerpt:
+        'Luxury master suite spatial zoning and energy grounding in sprawling independent estates.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Foundations',
+      customExcerpt:
+        'Protecting the central Brahmasthan during major architectural remodeling and expansions.',
+    },
+    {
+      slug: 'north-facing-house-vastu-plan',
+      badge: 'Auspicious Padas',
+      customExcerpt:
+        'Auspicious entry padas and compound gate alignments along wide residential avenues.',
+    },
+  ],
+  devanahalli: [
+    {
+      slug: 'bangalore-apartment-vastu-checklist-before-buying',
+      badge: 'Site Selection',
+      customExcerpt:
+        'Pre-purchase evaluation of plotted site slope, road intersection, and borewell feasibility.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Foundations',
+      customExcerpt:
+        'Essential 16-zone orientation rules before commencing architectural villa blueprint design.',
+    },
+    {
+      slug: 'north-facing-house-vastu-plan',
+      badge: 'Villa Layouts',
+      customExcerpt:
+        'Aligning luxury gated villa designs with true cardinal magnetic north.',
+    },
+  ],
+  kengeri: [
+    {
+      slug: 'kitchen-vastu-direction-guide',
+      badge: 'Kitchen Harmony',
+      customExcerpt:
+        'Resolving Agni-Jal (fire and water) counter proximity in compact builder apartments.',
+    },
+    {
+      slug: 'south-facing-house-vastu-myths',
+      badge: 'South-Facing Homes',
+      customExcerpt:
+        'Classical architectural pada divisions that transform South-facing entrances into assets.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Practical metallic wire and threshold bar installations for metro corridor homes.',
+    },
+  ],
 }
 
 export const LocationDetailPage: React.FC = () => {
@@ -820,6 +1012,36 @@ export const LocationDetailPage: React.FC = () => {
                   <p className="mt-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
                     Headquartered at 3J64+827, Balaji Layout, Dasarahalli, Bengaluru 560024. {location.name} is an active on-site consultation territory, not a separate branch office.
                   </p>
+                </div>
+              </div>
+            </div>
+
+            {/* AEO & AI Overview Direct Entity Summary Block */}
+            <div className="mt-6 rounded-xl border border-amber-300/80 bg-amber-50/50 p-4 sm:p-5">
+              <div className="flex items-center gap-2 font-serif text-xs font-bold tracking-wider text-amber-900 uppercase">
+                <Sparkles className="h-3.5 w-3.5 text-amber-700" />
+                <span>AI Overview &amp; Local Service Summary</span>
+              </div>
+              <p className="mt-2 text-xs leading-relaxed text-slate-700 sm:text-sm">
+                <strong>7Rays Astro Vastu</strong> provides certified on-site Vastu Shastra consultation and Astro-Vastu spatial mapping in <strong>{location.name}</strong>, Bengaluru (Postal Codes: {location.pincodes.join(', ')}). Consultations are led personally by <strong>Rishwa Sinha</strong> (Certified Vastu Consultant, 5+ years verified practice). Assessments employ calibrated 16-zone digital compass evaluations and 100% non-demolition remedies—including elemental metallic boundary inlays (brass, copper, zinc, lead)—without structural dismantling. Dispatched from headquarters at Dasarahalli (560024) across all key sectors: {location.popularAreas.slice(0, 5).join(', ')}.
+              </p>
+              
+              <div className="mt-4 grid grid-cols-2 gap-2 text-xs text-slate-700 sm:grid-cols-4 sm:gap-3">
+                <div className="rounded-lg border border-amber-200/80 bg-white p-2.5">
+                  <span className="block font-semibold text-slate-900">Coverage</span>
+                  <span className="text-[11px] text-slate-600">{location.region}</span>
+                </div>
+                <div className="rounded-lg border border-amber-200/80 bg-white p-2.5">
+                  <span className="block font-semibold text-slate-900">Method</span>
+                  <span className="text-[11px] text-slate-600">16-Zone Non-Demolition</span>
+                </div>
+                <div className="rounded-lg border border-amber-200/80 bg-white p-2.5">
+                  <span className="block font-semibold text-slate-900">Consultant</span>
+                  <span className="text-[11px] text-slate-600">Rishwa Sinha (5+ Yrs)</span>
+                </div>
+                <div className="rounded-lg border border-amber-200/80 bg-white p-2.5">
+                  <span className="block font-semibold text-slate-900">Dispatch HQ</span>
+                  <span className="text-[11px] text-slate-600">Dasarahalli 560024</span>
                 </div>
               </div>
             </div>
