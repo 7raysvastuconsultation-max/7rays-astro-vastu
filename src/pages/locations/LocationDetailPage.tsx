@@ -176,6 +176,46 @@ const bangaloreLocalityImages: Record<string, { image: string; alt: string }> = 
     image: '/images/services/residential-new-home.webp',
     alt: 'Banaswadi and Subbannapalya Bangalore Duplex and Builder Floor Architecture',
   },
+  'hbr-layout': {
+    image: '/images/services/residential-villa.webp',
+    alt: 'HBR Layout Bangalore BDA Plotted Homes and Ring Road Commercial Architecture',
+  },
+  kammanahalli: {
+    image: '/images/services/commercial-retail-showroom.webp',
+    alt: 'Kammanahalli Bangalore High-Street Retail and Contemporary Residences',
+  },
+  jalahalli: {
+    image: '/images/insights/south-facing-house-villa.webp',
+    alt: 'Jalahalli Bangalore Plotted Bungalows and Green Township Architecture',
+  },
+  vidyaranyapura: {
+    image: '/images/services/residential-new-home.webp',
+    alt: 'Vidyaranyapura Bangalore BDA Plotted Duplexes and Plotted Residences',
+  },
+  bommanahalli: {
+    image: '/images/services/residential-apartment.webp',
+    alt: 'Bommanahalli Bangalore Commuter Apartments and Hosur Road Commercial Hub',
+  },
+  basaveshwaranagar: {
+    image: '/images/services/residential-bedroom.webp',
+    alt: 'Basaveshwaranagar Bangalore Traditional Family Homes and BDA Bungalows',
+  },
+  'richmond-town': {
+    image: '/images/projects/luxury-residence-mumbai.webp',
+    alt: 'Richmond Town Central Bangalore Luxury Penthouses and Corporate Suites',
+  },
+  ulsoor: {
+    image: '/images/hero-penthouse.webp',
+    alt: 'Ulsoor Bangalore Lakefront Luxury Apartments and Heritage Retail Architecture',
+  },
+  padmanabhanagar: {
+    image: '/images/services/residential-corrections.webp',
+    alt: 'Padmanabhanagar South Bangalore Plotted Duplexes and Medical Clinics',
+  },
+  'kudlu-gate': {
+    image: '/images/insights/insight-apartments.webp',
+    alt: 'Kudlu Gate Bangalore High-Rise Mivan Gated Community Architecture',
+  },
 
 }
 
@@ -945,6 +985,206 @@ const localityRelatedArticleConfig: Record<string, RelatedArticleConfig[]> = {
       badge: 'Non-Demolition',
       customExcerpt:
         'Non-invasive perimeter corrections for modern interiors and leased spaces.',
+    },
+  ],
+  'hbr-layout': [
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Plotted Homes',
+      customExcerpt:
+        'Essential foundational rules for multi-level BDA plotted residences in Bangalore.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Neutralizing Outer Ring Road vehicle vibration and road hit energies without civil alteration.',
+    },
+    {
+      slug: 'bathroom-toilet-vastu-remedies',
+      badge: 'Zoning Fixes',
+      customExcerpt:
+        'Elemental boundary techniques for plumbing shafts and water tank placements.',
+    },
+  ],
+  kammanahalli: [
+    {
+      slug: 'retail-store-and-showroom-vastu',
+      badge: 'Commercial Retail',
+      customExcerpt:
+        'Strategic cash counter, entrance orientation, and footfall circulation for boutique shops.',
+    },
+    {
+      slug: 'restaurant-and-hospitality-vastu',
+      badge: 'Hospitality',
+      customExcerpt:
+        'Kitchen fire zone calibration and customer dwell-time optimization for cafes.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Non-invasive metallic strip threshold alignments for leased commercial premises.',
+    },
+  ],
+  jalahalli: [
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Bungalow Vastu',
+      customExcerpt:
+        'Directional boundary and natural slope balancing for expansive plotted properties.',
+    },
+    {
+      slug: 'master-bedroom-vastu-guidelines',
+      badge: 'Bedroom Stability',
+      customExcerpt:
+        'Promoting restorative rest and patriarchal stability in leafy heritage residences.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Zero Civil Work',
+      customExcerpt:
+        'Subterranean metallic rod remedies that preserve mature trees and garden terrain.',
+    },
+  ],
+  vidyaranyapura: [
+    {
+      slug: 'north-facing-house-vastu-plan',
+      badge: 'North-Facing Homes',
+      customExcerpt:
+        'Optimizing wealth, career expansion, and entrance Pada for North-facing BDA plots.',
+    },
+    {
+      slug: 'bathroom-toilet-vastu-remedies',
+      badge: 'Drainage Balance',
+      customExcerpt:
+        'Isolating septic tank suction and internal staircase weights without civil damage.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Family Duplex',
+      customExcerpt:
+        'Balancing multi-tier family homes and independent water sumps in North Bangalore.',
+    },
+  ],
+  bommanahalli: [
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Apartment Living',
+      customExcerpt:
+        'Space-efficient spatial adaptations for high-density commuter apartments on Hosur Road.',
+    },
+    {
+      slug: 'factory-machinery-and-raw-material-vastu',
+      badge: 'Industrial Trade',
+      customExcerpt:
+        'Heavy motor positioning and dispatch flow optimization for SME units and workshops.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Elemental metallic tape barriers for back-to-back kitchen and bathroom walls.',
+    },
+  ],
+  basaveshwaranagar: [
+    {
+      slug: 'kitchen-vastu-direction-guide',
+      badge: 'Kitchen Harmony',
+      customExcerpt:
+        'Calibrating the Southeast Agni fire zone to protect family health and financial peace.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Traditional Homes',
+      customExcerpt:
+        'Preserving Brahmasthan clarity and puja room sanctity in vertical family bungalows.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Non-Demolition',
+      customExcerpt:
+        'Neutralizing anti-clockwise internal staircases without tearing down marble steps.',
+    },
+  ],
+  'richmond-town': [
+    {
+      slug: 'office-layout-executive-cabin-vastu',
+      badge: 'Executive Suite',
+      customExcerpt:
+        'Strategic Managing Director cabin orientation and boardroom leadership seating.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Luxury Penthouses',
+      customExcerpt:
+        'Subtle elemental shielding for private terrace plunge pools and extensive glass facades.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Heritage Redevelopment',
+      customExcerpt:
+        'Harmonizing colonial architectural volumes with contemporary high-end interiors.',
+    },
+  ],
+  ulsoor: [
+    {
+      slug: 'bangalore-apartment-vastu-checklist-before-buying',
+      badge: 'Lakefront Buying',
+      customExcerpt:
+        'Critical water body directional checks for apartments facing Ulsoor Lake.',
+    },
+    {
+      slug: 'retail-store-and-showroom-vastu',
+      badge: 'Bazaar Retail',
+      customExcerpt:
+        'Rejuvenating narrow trade shops and commercial cash counter placement.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Metro Corridor',
+      customExcerpt:
+        'Deflecting high-voltage electromagnetic static from elevated transit tracks.',
+    },
+  ],
+  padmanabhanagar: [
+    {
+      slug: 'south-facing-house-vastu-myths',
+      badge: 'South-Facing Homes',
+      customExcerpt:
+        'Harnessing high-authority leadership and prosperity in South Bangalore family properties.',
+    },
+    {
+      slug: 'kitchen-vastu-direction-guide',
+      badge: 'Fire Calibration',
+      customExcerpt:
+        'Remediating South-West kitchen defects with natural yellow stone boundary slabs.',
+    },
+    {
+      slug: 'vastu-principles-every-homeowner-should-know',
+      badge: 'Plotted Villas',
+      customExcerpt:
+        'Grounding multi-tier storage wardrobes and protecting domestic serenity.',
+    },
+  ],
+  'kudlu-gate': [
+    {
+      slug: 'vastu-for-modern-apartments-in-bangalore',
+      badge: 'Mivan High-Rises',
+      customExcerpt:
+        'Zero-demolition non-invasive solutions tailored for pre-cast shear wall apartments.',
+    },
+    {
+      slug: 'best-directions-for-home-office',
+      badge: 'Remote Workspaces',
+      customExcerpt:
+        'Maximizing cognitive focus and tech career expansion from home office setups.',
+    },
+    {
+      slug: 'vastu-remedies-without-demolition-modern-apartments',
+      badge: 'Angular Cuts',
+      customExcerpt:
+        'Virtual floor plan rectification for 45-degree chamfered balconies and open terraces.',
     },
   ],
 

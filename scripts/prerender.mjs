@@ -89,7 +89,7 @@ const staticRoutes = [
   "404",
 ]
 
-const locationSlugs = ["indiranagar", "hsr-layout", "koramangala", "whitefield", "hebbal", "sarjapur-road", "electronic-city", "jayanagar", "marathahalli", "yelahanka", "banashankari", "malleshwaram", "bellandur", "btm-layout", "bannerghatta-road", "kalyan-nagar", "thanisandra", "rr-nagar", "basavanagudi", "kanakapura-road", "jp-nagar", "rajajinagar", "hennur-road", "cv-raman-nagar", "peenya", "sadashivanagar", "devanahalli", "kengeri", "sahakar-nagar", "yeshwanthpur", "kr-puram", "mahadevapura", "domlur", "frazer-town", "kasturi-nagar", "vijayanagar", "nagawara", "banaswadi", "mumbai", "delhi-ncr", "hyderabad", "pune", "kolkata"]
+const locationSlugs = ["indiranagar", "hsr-layout", "koramangala", "whitefield", "hebbal", "sarjapur-road", "electronic-city", "jayanagar", "marathahalli", "yelahanka", "banashankari", "malleshwaram", "bellandur", "btm-layout", "bannerghatta-road", "kalyan-nagar", "thanisandra", "rr-nagar", "basavanagudi", "kanakapura-road", "jp-nagar", "rajajinagar", "hennur-road", "cv-raman-nagar", "peenya", "sadashivanagar", "devanahalli", "kengeri", "sahakar-nagar", "yeshwanthpur", "kr-puram", "mahadevapura", "domlur", "frazer-town", "kasturi-nagar", "vijayanagar", "nagawara", "banaswadi", "hbr-layout", "kammanahalli", "jalahalli", "vidyaranyapura", "bommanahalli", "basaveshwaranagar", "richmond-town", "ulsoor", "padmanabhanagar", "kudlu-gate", "mumbai", "delhi-ncr", "hyderabad", "pune", "kolkata"]
 
 const blogSlugs = [
   "how-to-choose-vastu-consultation-services",

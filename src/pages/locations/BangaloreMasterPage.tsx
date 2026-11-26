@@ -784,6 +784,66 @@ export const BangaloreMasterPage: React.FC = () => {
               >
                 Banaswadi &amp; Subbannapalya
               </Link>
+              <Link
+                to="/locations/hbr-layout/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                HBR Layout &amp; Ring Road
+              </Link>
+              <Link
+                to="/locations/kammanahalli/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Kammanahalli &amp; Nehru Road
+              </Link>
+              <Link
+                to="/locations/jalahalli/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Jalahalli &amp; HMT / BEL Township
+              </Link>
+              <Link
+                to="/locations/vidyaranyapura/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Vidyaranyapura &amp; BEL Layout
+              </Link>
+              <Link
+                to="/locations/bommanahalli/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Bommanahalli &amp; Begur Road
+              </Link>
+              <Link
+                to="/locations/basaveshwaranagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Basaveshwaranagar &amp; KHBF Layout
+              </Link>
+              <Link
+                to="/locations/richmond-town/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Richmond Town &amp; Langford Town
+              </Link>
+              <Link
+                to="/locations/ulsoor/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Ulsoor &amp; Halasuru Lake Corridor
+              </Link>
+              <Link
+                to="/locations/padmanabhanagar/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Padmanabhanagar &amp; Deve Gowda Road
+              </Link>
+              <Link
+                to="/locations/kudlu-gate/"
+                className="rounded-lg border border-amber-200/70 bg-[#FAF8F5] px-3 py-1.5 font-medium text-slate-700 hover:border-amber-400 hover:text-amber-800"
+              >
+                Kudlu Gate &amp; Haralur Corridor
+              </Link>
             </div>
           </div>
         </div>
