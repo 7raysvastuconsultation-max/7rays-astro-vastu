@@ -112,6 +112,7 @@ const blogSlugs = [
   "astrology-vs-vastu-difference-and-synthesis",
   "understanding-dasha-cycles-and-transitions",
   "bangalore-apartment-vastu-checklist-before-buying",
+  "main-entrance-vastu-direction-padas-remedies",
 ]
 
 const caseStudySlugs = [

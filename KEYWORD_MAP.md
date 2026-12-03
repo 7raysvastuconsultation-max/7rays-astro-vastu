@@ -35,6 +35,12 @@ To prevent search intent fragmentation, Google query-splitting, and internal ran
    - `/astrology/*`: Pure birth chart, career, marriage, and business astrological readings without architectural mapping.
    - `/vastu/*`: Spatial architectural alignment without mandatory individual horoscopic analysis.
 
+6. **Main Entrance Intent Partitioning**:
+   - `/vastu/residential/`: Broad residential entry guidelines within complete home layouts.
+   - `/blog/main-entrance-vastu-direction-padas-remedies/`: Deep informational technical guide explaining the 32-pada angular matrix, deity energies, cardinal directional evaluations, and non-demolition metallic threshold corrections.
+   - `/blog/north-facing-house-vastu-plan/`: Focuses exclusively on complete North-facing layout blueprints, Kuber zone, and room placements.
+   - `/blog/south-facing-house-vastu-myths/`: Focuses on debunking South-facing house taboos and overall South-quadrant spatial planning.
+
 ---
 
 ## 2. Master URL & Keyword Allocation Matrix
@@ -178,6 +184,7 @@ To prevent search intent fragmentation, Google query-splitting, and internal ran
 | `https://7raysastrovastu.in/blog/how-to-choose-vastu-consultation-services/` | how to choose vastu consultant | what to look for in vastu consultant, certified vastu expert questions, fake vastu warning | Informational | `Article`, `FAQPage` | Educates buyers on evaluating qualifications, avoiding demolition fraud, and checking credentials. |
 | `https://7raysastrovastu.in/blog/vastu-for-modern-apartments-in-bangalore/` | vastu for modern apartments | apartment vastu challenges, high rise flat vastu tips, non structural vastu for apartments | Informational | `Article`, `FAQPage` | **Informational editorial**. Analyzes common structural constraints in modern builder layouts. |
 | `https://7raysastrovastu.in/blog/bangalore-apartment-vastu-checklist-before-buying/` | apartment vastu checklist before buying | flat purchase vastu checklist, vastu audit before token money, apartment selection vastu | Informational | `Article`, `FAQPage` | **Pre-purchase decision guide**. Step-by-step checklist for buyers evaluating builder blueprints. |
+| `https://7raysastrovastu.in/blog/main-entrance-vastu-direction-padas-remedies/` | main entrance vastu | best direction for main door as per vastu, 32 entrance padas vastu, main entrance vastu remedies without demolition | Informational | `Article`, `FAQPage` | **Main entrance authority guide**. Details 32 door padas, auspicious zones, and non-demolition threshold remedies. |
 | `https://7raysastrovastu.in/blog/vastu-remedies-without-demolition-modern-apartments/` | vastu remedies without demolition | how to fix vastu dosh without breaking walls, metal strip vastu remedies, non demolition techniques | Informational | `Article`, `FAQPage` | Educational guide explaining the physics, metallurgy, and zone balancing of non-demolition tools. |
 | `https://7raysastrovastu.in/blog/vastu-principles-every-homeowner-should-know/` | basic vastu principles for home | vastu tips for homeowners, 16 vastu zones explained, 5 elements vastu pancha tattva | Informational | `Article`, `FAQPage` | Comprehensive introductory primer on elemental directions and zone functions. |
 | `https://7raysastrovastu.in/blog/best-directions-for-home-office/` | best vastu direction for home office | work from home vastu, wfh desk direction vastu, study table vastu direction | Informational | `Article`, `FAQPage` | Practical WFH desk placements, lighting, and laptop orientations for professionals. |
