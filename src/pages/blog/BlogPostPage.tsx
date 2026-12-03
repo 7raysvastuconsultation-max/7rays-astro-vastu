@@ -264,7 +264,6 @@ export const BlogPostPage: React.FC = () => {
       <BreadcrumbSchema
         items={[
           { name: 'Insights', url: '/blog/' },
-          { name: post.category, url: '/blog/' },
           { name: post.title, url: `/blog/${post.slug}/` },
         ]}
       />
@@ -291,11 +290,7 @@ export const BlogPostPage: React.FC = () => {
               Insights
             </Link>
             <ChevronRight className="mx-2 h-3.5 w-3.5 text-slate-400" />
-            <Link to="/blog/" className="transition hover:text-slate-900">
-              {post.category || 'Residential Vastu'}
-            </Link>
-            <ChevronRight className="mx-2 h-3.5 w-3.5 text-slate-400" />
-            <span className="max-w-[180px] truncate font-medium text-slate-900 sm:max-w-md">
+            <span className="max-w-[200px] truncate font-medium text-slate-900 sm:max-w-md">
               {post.title}
             </span>
           </nav>

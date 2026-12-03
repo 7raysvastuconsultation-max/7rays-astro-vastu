@@ -116,4 +116,99 @@ describe('CI SEO & Static Build Validation Suite', () => {
       expect(fs.existsSync(checkScript)).toBe(true)
     })
   })
+
+  describe('4. Structured Data & Schema Cross-Validation', () => {
+    const htmlFiles = getAllHtmlFiles(distDir)
+
+    it('all BreadcrumbList schemas have valid, sequential, and strictly unique URLs', () => {
+      let breadcrumbCount = 0
+
+      for (const filePath of htmlFiles) {
+        const rel = path.relative(distDir, filePath).replace(/\\/g, '/')
+        const fileContent = fs.readFileSync(filePath, 'utf8')
+        const jsonLdMatches = [
+          ...fileContent.matchAll(/<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/gi),
+        ]
+
+        for (const match of jsonLdMatches) {
+          try {
+            const data = JSON.parse(match[1])
+            if (data['@type'] === 'BreadcrumbList') {
+              breadcrumbCount++
+              expect(Array.isArray(data.itemListElement)).toBe(true)
+              expect(data.itemListElement.length).toBeGreaterThanOrEqual(2)
+
+              const urls = data.itemListElement.map((item: any) => item.item)
+              // Strict uniqueness check: no duplicate URLs across breadcrumb levels
+              const seen = new Set<string>()
+              for (const u of urls) {
+                expect(seen.has(u), `Duplicate URL in BreadcrumbList in ${rel}: ${u}`).toBe(false)
+                seen.add(u)
+                expect(u.startsWith(CANONICAL_ORIGIN)).toBe(true)
+              }
+
+              // Strict sequential positions: 1, 2, ..., N
+              data.itemListElement.forEach((item: any, idx: number) => {
+                expect(item.position).toBe(idx + 1)
+                expect(typeof item.name).toBe('string')
+                expect(item.name.length).toBeGreaterThan(0)
+              })
+            }
+          } catch (e: any) {
+            throw new Error(`JSON-LD parse error in ${rel}: ${e.message}`)
+          }
+        }
+      }
+
+      expect(breadcrumbCount).toBeGreaterThanOrEqual(100)
+    })
+
+    it('Main Entrance Vastu guide has valid BreadcrumbList and BlogPosting schemas aligned with canonical', () => {
+      const guidePath = path.join(distDir, 'blog/main-entrance-vastu-direction-padas-remedies/index.html')
+      expect(fs.existsSync(guidePath)).toBe(true)
+      const fileContent = fs.readFileSync(guidePath, 'utf8')
+
+      const jsonLdMatches = [
+        ...fileContent.matchAll(/<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/gi),
+      ]
+
+      let breadcrumbSchema: any = null
+      let blogPostingSchema: any = null
+      let faqSchema: any = null
+
+      for (const match of jsonLdMatches) {
+        const data = JSON.parse(match[1])
+        if (data['@type'] === 'BreadcrumbList') breadcrumbSchema = data
+        if (data['@type'] === 'BlogPosting') blogPostingSchema = data
+        if (data['@type'] === 'FAQPage') faqSchema = data
+      }
+
+      expect(breadcrumbSchema).not.toBeNull()
+      expect(blogPostingSchema).not.toBeNull()
+      expect(faqSchema).not.toBeNull()
+
+      const expectedCanonical = `${CANONICAL_ORIGIN}/blog/main-entrance-vastu-direction-padas-remedies/`
+
+      // Validate BreadcrumbList structure
+      expect(breadcrumbSchema['@context']).toBe('https://schema.org')
+      expect(breadcrumbSchema.itemListElement.length).toBe(3)
+      expect(breadcrumbSchema.itemListElement[0].name).toBe('Home')
+      expect(breadcrumbSchema.itemListElement[0].item).toBe(`${CANONICAL_ORIGIN}/`)
+      expect(breadcrumbSchema.itemListElement[1].name).toBe('Insights')
+      expect(breadcrumbSchema.itemListElement[1].item).toBe(`${CANONICAL_ORIGIN}/blog/`)
+      expect(breadcrumbSchema.itemListElement[2].item).toBe(expectedCanonical)
+
+      // Validate BlogPosting (Article) schema
+      expect(blogPostingSchema['@context']).toBe('https://schema.org')
+      expect(blogPostingSchema.url).toBe(expectedCanonical)
+      expect(blogPostingSchema.mainEntityOfPage['@id']).toBe(expectedCanonical)
+      expect(blogPostingSchema.author['@id']).toBe(`${CANONICAL_ORIGIN}/#rishwa-sinha`)
+      expect(blogPostingSchema.publisher['@id']).toBe(`${CANONICAL_ORIGIN}/#organization`)
+      expect(blogPostingSchema.headline).toContain('Main Entrance Vastu')
+
+      // Cross-validation: Breadcrumb leaf matches BlogPosting canonical URL
+      const leafBreadcrumb = breadcrumbSchema.itemListElement[breadcrumbSchema.itemListElement.length - 1]
+      expect(leafBreadcrumb.item).toBe(blogPostingSchema.url)
+    })
+  })
 })

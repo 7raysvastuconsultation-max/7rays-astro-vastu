@@ -22,13 +22,23 @@ export const BreadcrumbSchema: React.FC<BreadcrumbSchemaProps> = ({ items }) => 
     return cleanPath ? `${siteConfig.url}/${cleanPath}/` : `${siteConfig.url}/`
   }
 
-  const fullItems = [
+  const rawItems = [
     { name: 'Home', url: `${siteConfig.url}/` },
     ...sanitizedItems.map((item) => ({
       name: item.name,
       url: normalizeItemUrl(item.url),
     })),
   ]
+
+  // Deduplicate consecutive or identical URLs to guarantee a valid Schema.org / Google Search hierarchy
+  const fullItems: typeof rawItems = []
+  const seenUrls = new Set<string>()
+  for (const item of rawItems) {
+    if (!seenUrls.has(item.url)) {
+      seenUrls.add(item.url)
+      fullItems.push(item)
+    }
+  }
 
   const schema = {
     '@context': 'https://schema.org',
