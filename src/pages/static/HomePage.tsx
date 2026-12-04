@@ -46,8 +46,8 @@ export const HomePage: React.FC = () => {
   return (
     <>
       <SEOHead
-        title="Vastu Consultant in Bangalore for Homes & Offices | 7Rays"
-        description="Explore residential, apartment and office Vastu consultations in Bangalore with 7Rays Astro Vastu. Learn about the assessment process, on-site coverage and non-demolition options."
+        title="Vastu & Astrology Consultation by Rishwa Sinha | 7Rays Astro Vastu"
+        description="7Rays Astro Vastu offers Vastu Shastra and Vedic astrology consultations for homes, apartments, offices and factories, on-site in Bengaluru and online across India, with a non-demolition approach."
         canonicalUrl={siteConfig.url}
       />
       <OrganizationSchema />
@@ -85,12 +85,24 @@ export const HomePage: React.FC = () => {
 
             {/* Main Headline with Target Commercial Intent */}
             <h1 className="font-serif text-3xl leading-[1.15] font-bold tracking-tight text-white sm:text-5xl lg:text-[62px]">
-              Vastu Consultant in Bangalore for Homes &amp; Offices
+              Vastu &amp; Astrology Consultation for Homes &amp; Offices
             </h1>
 
             {/* Subtitle */}
             <p className="subtitle max-w-xl text-sm leading-relaxed font-light text-slate-200 sm:text-base">
               Align Your Space. Transform Your Life Through Scientific Non-Demolition Energy Balancing.
+            </p>
+
+            {/* Primary local hub link: the Bangalore hub owns Bangalore consultant queries */}
+            <p className="max-w-xl text-sm leading-relaxed text-slate-300">
+              Based in Bengaluru? See our{' '}
+              <Link
+                to="/locations/bangalore/"
+                className="font-semibold text-amber-300 underline decoration-amber-400/50 underline-offset-4 transition hover:text-amber-200"
+              >
+                Vastu consultant in Bangalore
+              </Link>{' '}
+              page for on-site visits, areas covered and how a home or office audit works.
             </p>
 
             {/* CTA Buttons */}
