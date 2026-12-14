@@ -163,6 +163,26 @@ describe('CI SEO & Static Build Validation Suite', () => {
       expect(breadcrumbCount).toBeGreaterThanOrEqual(100)
     })
 
+    it('every Bangalore locality page has one contextual body link to the Bangalore hub', () => {
+      const prerender = fs.readFileSync(path.resolve(__dirname, '../scripts/prerender.mjs'), 'utf8')
+      const block = prerender.match(/const locationSlugs = \[([\s\S]*?)\]/)
+      expect(block).not.toBeNull()
+      const regional = new Set(['mumbai', 'delhi-ncr', 'hyderabad', 'pune', 'kolkata'])
+      const slugs = (block![1].match(/"([^"]+)"/g) || []).map((x) => x.replace(/"/g, '')).filter((x) => !regional.has(x))
+      expect(slugs.length).toBe(48)
+      const anchors = new Set<string>()
+      for (const slug of slugs) {
+        const html = fs.readFileSync(path.join(distDir, 'locations', slug, 'index.html'), 'utf8')
+        const m = html.match(/<p[^>]*data-hub-link="bangalore"[^>]*>([\s\S]*?)<\/p>/)
+        expect(m, `missing hub sentence on ${slug}`).not.toBeNull()
+        const a = m![1].match(/<a[^>]*href="\/locations\/bangalore\/"[^>]*>([^<]+)<\/a>/)
+        expect(a, `missing hub link on ${slug}`).not.toBeNull()
+        expect(a![1].toLowerCase()).not.toContain('best')
+        anchors.add(a![1])
+      }
+      expect(anchors.size).toBeGreaterThanOrEqual(5)
+    })
+
     it('Main Entrance Vastu guide has valid BreadcrumbList and BlogPosting schemas aligned with canonical', () => {
       const guidePath = path.join(distDir, 'blog/main-entrance-vastu-direction-padas-remedies/index.html')
       expect(fs.existsSync(guidePath)).toBe(true)

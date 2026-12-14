@@ -1190,6 +1190,35 @@ const localityRelatedArticleConfig: Record<string, RelatedArticleConfig[]> = {
 
 }
 
+/**
+ * One natural, contextual body link from every locality page to the Bangalore hub.
+ * Anchors rotate by record order so the 48 pages don't repeat one exact-match phrase.
+ * "best" is deliberately not used as an anchor. Keep claims factual.
+ */
+const hubLinkClass = 'font-medium text-amber-300 underline decoration-amber-400/50 underline-offset-2 hover:text-amber-200'
+
+const renderHubSentence = (name: string, index: number): React.ReactNode => {
+  const hub = (anchor: string) => (
+    <Link to="/locations/bangalore/" className={hubLinkClass}>
+      {anchor}
+    </Link>
+  )
+  switch (((index % 6) + 6) % 6) {
+    case 0:
+      return <>This page covers what is specific to {name}; for how on-site visits work across the city, see our {hub('Vastu consultation in Bangalore')} hub.</>
+    case 1:
+      return <>Looking beyond {name}? Our {hub('Bangalore Vastu consultant')} page covers city-wide consultation formats, visit planning and service areas.</>
+    case 2:
+      return <>Visits to {name} are scheduled from our Dasarahalli headquarters, and the {hub('Bangalore Vastu hub')} explains how consultations are organised across the city.</>
+    case 3:
+      return <>For the full list of Bengaluru neighbourhoods we visit and how a consultation runs, start at our {hub('Vastu consulting in Bangalore')} overview.</>
+    case 4:
+      return <>Wherever your property is in the city, our {hub('Vastu consultant in Bangalore')} page sets out what an on-site consultation includes before you book one in {name}.</>
+    default:
+      return <>{name} is one part of our wider {hub('Vastu services across Bengaluru')}, where you can compare residential, commercial and audit options.</>
+  }
+}
+
 export const LocationDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>()
   const location = locationsData.find((l) => l.slug === slug || l.id === slug)
@@ -1324,6 +1353,13 @@ export const LocationDetailPage: React.FC = () => {
 
               <p className="mt-5 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base font-light">
                 {location.metaDescription}
+              </p>
+
+              <p
+                data-hub-link="bangalore"
+                className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base font-light"
+              >
+                {renderHubSentence(location.name, locationsData.indexOf(location))}
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2 text-xs text-slate-300">
