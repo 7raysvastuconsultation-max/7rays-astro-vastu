@@ -200,7 +200,7 @@ To prevent search intent fragmentation, Google query-splitting, and internal ran
 | `https://7raysastrovastu.in/blog/how-geopathic-stress-causes-insomnia-and-fatigue/` | geopathic stress vastu | earth radiation sleep issues, dowsing rods geopathic stress, gauss meter electromagnetic scan | Informational | `Article`, `FAQPage`, `BreadcrumbList` | Scientific overview of subterranean water veins, magnetic grid lines, and diagnostic tools. |
 | `https://7raysastrovastu.in/blog/what-is-vedic-astrology-birth-chart-guide/` | what is vedic astrology birth chart | how to read janma kundli, 12 houses vedic astrology, ascendant lagna meaning | Informational | `Article`, `FAQPage`, `BreadcrumbList` | Educational primer explaining the 12 houses, zodiac signs, and planetary rulerships. |
 | `https://7raysastrovastu.in/blog/career-astrology-professional-path-guidelines/` | career astrology guidelines | 10th house career planetary indicators, saturn job changes astrology, promotion timing kundli | Informational | `Article`, `FAQPage`, `BreadcrumbList` | Detailed guide on assessing vocation, planetary periods, and career inflection points. |
-| `https://7raysastrovastu.in/blog/astrology-vs-vastu-difference-and-synthesis/` | astrology vs vastu difference | difference between vastu and astrology, how horoscope and vastu work together | Informational | `Article`, `FAQPage`, `BreadcrumbList` | Compares spatial external environment (Vastu) with internal karmic timeline (Astrology). |
+| `https://7raysastrovastu.in/blog/astrology-vs-vastu-difference-and-synthesis/` | vastu vs astrology | astrology vs vastu, astrology vs vastu difference, difference between vastu and astrology, how horoscope and vastu work together (not: astro vastu consultation — services page; vastu & astrology consultation — homepage) | Informational | `Article`, `FAQPage`, `BreadcrumbList` | Compares spatial external environment (Vastu) with internal karmic timeline (Astrology). |
 | `https://7raysastrovastu.in/blog/understanding-dasha-cycles-and-transitions/` | understanding dasha cycles astrology | vimshottari dasha transitions, mahadasha antardasha effects, major dasha shifts | Informational | `Article`, `FAQPage`, `BreadcrumbList` | Explains Vimshottari Dasha mechanics, timing life transitions, and remedial pacing. |
 
 ---
@@ -253,3 +253,18 @@ To prevent search intent fragmentation, Google query-splitting, and internal ran
 - **Checkpoints:** day 14 = 2026-12-28, day 30 = 2027-01-13. Measure page clicks, impressions, average position for the primary query and the stove/hob/sink cluster, and CTR.
 - **Revert rule:** if page clicks fall >30% vs the baseline window at day 30 and no Google core/spam update is confirmed in that window, revert title/H1 first; content stays unless rankings for the cluster also drop.
 - **Next eligible edit to this page:** 2026-12-28.
+
+### 2026-12-14 — `/blog/astrology-vs-vastu-difference-and-synthesis/` title & meta test
+- **Change (title/meta only; visible article copy, H1 and updated date unchanged):**
+  - SEO title: `Astrology vs Vastu: Key Differences & Synthesis Guide | 7Rays` → `Vastu vs Astrology: Difference Explained, Side by Side | 7Rays`
+  - Meta/OG description (new `seoDescription` field; was the excerpt): `Astrology reads timing from your birth chart; Vastu reads your space. Compare them side by side, see which planet rules each direction, and how both combine.`
+  - Code: optional `seoDescription` on `BlogPostItem`; `BlogPostPage` uses `seoDescription || excerpt` for meta and Article schema description.
+- **Why:** page had impressions near page 1 but zero clicks. Title now leads with the top GSC query word order ("vastu vs astrology") and signals the comparison table already on the page.
+- **Primary query:** `vastu vs astrology` (was `astrology vs vastu difference`). No other URL received astrology+vastu comparison impressions in the baseline window.
+- **Keyword data (Semrush, India, 2026-12-14):** astrology vs vastu — 0/mo, KD 0, CPC $0; vastu vs astrology — None yet; difference between vastu and astrology — None yet; vastu and astrology — 720/mo, KD 10, CPC $0.17 (not assigned; overlaps homepage "Vastu & Astrology" intent); astro vastu — 1,300/mo, KD 10 (owned by brand/services, not this article).
+- **Baseline (GSC, sc-domain:7raysastrovastu.in, 2026-11-14 → 2026-12-12):** 0 clicks, 80 impressions, 0% CTR, avg position 10.5. Visible queries: vastu vs astrology (5 impr, pos 8.2), vastu and astrology (4, pos 42), vs astrology (2, pos 34.5). Most impressions are anonymised queries. Prior 28 days (2026-10-17 → 2026-11-13): 39 impressions, 0 clicks, split across slash/non-slash URLs.
+- **Commodity test:** not applicable — no new content; metadata-only test.
+- **Checkpoints:** day 14 = 2026-12-28, day 30 = 2027-01-13. Compare against a matching-length window before the change. Measure page clicks, CTR, impressions, avg position, and the `vastu vs astrology` query row.
+- **Success:** any clicks with CTR above 0% at a similar average position (±3). Low volume — treat day 14 as directional and decide at day 30.
+- **Revert rule:** there are no baseline clicks, so the >30% click-drop rule cannot apply. Revert to the old title/meta if, at day 30, impressions fall >30% and avg position worsens by >3, or CTR is still 0% on ≥80 impressions — only after checking the Google Search Status Dashboard for a ranking update in the window.
+- **Do not edit this page again before 2026-12-28.**

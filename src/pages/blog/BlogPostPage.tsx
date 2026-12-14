@@ -251,7 +251,7 @@ export const BlogPostPage: React.FC = () => {
     <div className="min-h-screen bg-white text-slate-900 selection:bg-amber-100 selection:text-amber-950">
       <SEOHead
         title={`${post.seoTitle || post.title}`}
-        description={post.excerpt}
+        description={post.seoDescription || post.excerpt}
         canonicalUrl={canonicalUrl}
         ogImage={post.coverImage}
         ogType="article"
@@ -269,7 +269,7 @@ export const BlogPostPage: React.FC = () => {
       />
       <ArticleSchema
         headline={post.title}
-        description={post.excerpt}
+        description={post.seoDescription || post.excerpt}
         url={canonicalUrl}
         image={post.coverImage}
         datePublished={post.publishedAt}

@@ -67,6 +67,8 @@ export interface BlogPostItem {
   slug: string
   title: string
   seoTitle?: string
+  /** Optional SERP meta description; falls back to excerpt. Lets title/meta tests run without changing visible copy. */
+  seoDescription?: string
   excerpt: string
   content: string
   coverImage: string

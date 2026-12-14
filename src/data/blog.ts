@@ -1739,7 +1739,9 @@ Explore personalized vocational guidance through our [Career Astrology Services]
     id: 'astrology-vs-vastu-synthesis',
     slug: 'astrology-vs-vastu-difference-and-synthesis',
     title: 'Astrology vs Vastu Shastra: Key Differences and the Powerful Astro-Vastu Synthesis',
-    seoTitle: 'Astrology vs Vastu: Key Differences & Synthesis Guide | 7Rays',
+    seoTitle: 'Vastu vs Astrology: Difference Explained, Side by Side | 7Rays',
+    seoDescription:
+      'Astrology reads timing from your birth chart; Vastu reads your space. Compare them side by side, see which planet rules each direction, and how both combine.',
     excerpt:
       'What is the difference between astrology and Vastu Shastra? Learn how planetary timelines and spatial directional energies synthesize for home and career growth.',
     coverImage: '/images/insights/insight-five-elements.webp',
