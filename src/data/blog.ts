@@ -821,81 +821,158 @@ For comprehensive layout evaluations, explore our [Residential Vastu Consultancy
   {
     id: 'kitchen-vastu-direction-guide',
     slug: 'kitchen-vastu-direction-guide',
-    title: 'Kitchen Vastu & Agni Element: Optimal Stove, Sink & Appliance Orientations',
-    seoTitle: 'Kitchen Vastu Guide: Best Directions, Stove & Sink Rules | 7Rays',
+    title: 'Kitchen Direction as per Vastu: Stove, Hob & Sink Placement Guide',
+    seoTitle: 'Kitchen Direction as per Vastu: Stove, Hob & Sink Guide | 7Rays',
     excerpt:
-      'Plan your kitchen layout with Vastu: optimal directions for the gas stove, sink, and appliances to prevent fire-water clashes without structural civil work.',
+      'Kitchen direction as per Vastu: South-East first, North-West second. See the zone-by-zone table, gas stove and hob placement, cooking direction and sink spacing.',
     coverImage: '/images/services/residential-vastu.webp',
     category: 'Residential Vastu',
-    tags: ['Kitchen Vastu', 'Agni Element', 'Modular Kitchen', 'Fire Water Conflict'],
+    tags: ['Kitchen Vastu', 'Kitchen Direction', 'Gas Stove Direction', 'Hob Placement', 'Sink and Stove'],
     author: {
       name: 'Rishwa Sinha',
       title: 'Certified Vastu Consultant',
       avatar: '/images/rishwa-sinha.webp',
     },
     publishedAt: '2026-03-12T11:00:00+05:30',
-    updatedAt: '2026-03-29T15:00:00+05:30',
-    readingTimeMinutes: 6,
+    updatedAt: '2026-12-14T07:00:00+05:30',
+    readingTimeMinutes: 8,
     cluster: 'residential',
     subcluster: 'kitchens',
     searchIntent: 'informational',
     propertyType: 'residential',
     keyTakeaways: [
-      'The South-East (Agneya) quadrant is the primordial fire sector and the supreme direction for cooking hobs.',
-      'The cook should face East while preparing meals to absorb beneficial solar infrared rays and nourish family vitality.',
-      'Placing the cooking stove directly adjacent to the wash sink creates a destructive Fire-Water conflict that triggers health and financial drain.',
-      'A natural green marble slab inserted between the stove and sink introduces the wood element, harmoniously buffering elemental tension.',
+      'Traditional Vastu places the kitchen in the South-East (Agni) zone of the home, with the North-West as the usual second choice.',
+      'Inside any kitchen, the gas stove or hob goes in the South-East part of the room and the cook ideally faces East; North is the common fallback.',
+      'Keep the sink (water) and the stove (fire) apart: on different arms of an L-shaped counter, or with clear counter space between them, and not directly opposite each other.',
+      'Most apartment kitchens are not in the South-East. In our approach, you adjust what moves (hob, sink, appliances, cooking direction) before considering any civil work.',
     ],
     faqs: [
       {
-        question: 'What if my kitchen is located in the North-East corner?',
+        question: 'My kitchen is in the North-East. Do I have to move it?',
         answer:
-          'A North-East kitchen is a significant dosha because Fire burns the delicate Water/Spiritual zone. We correct this without demolition using yellow Jaisalmer marble under the burner and calibrated copper metallic boundary strips.',
+          'Not necessarily. Traditional Vastu is cautious about a North-East kitchen, but relocating a kitchen means new gas, plumbing and drainage lines. Start with what can move: place the hob in the South-East part of the kitchen, keep the sink and water filter towards its North-East, and keep the North-East part of the room light and uncluttered. Treat structural relocation as a separate decision for a renovation, made with your architect and a consultant who has seen the plan.',
       },
       {
-        question: 'Can the kitchen sink and cooking stove be on the same L-shaped counter?',
+        question: 'Which direction should I face while cooking if facing East is not possible?',
         answer:
-          'Yes, provided they are separated by at least 2 to 3 feet of counter space. If they are in close proximity, insert a vertical wooden divider or natural green stone between them to separate Fire and Water.',
+          'Facing North is the most widely accepted alternative, followed by West. Facing South while cooking is the placement most Vastu guides advise against. If your counter forces a South-facing position, a consultant will usually look first at whether the hob can move to another arm of the counter.',
+      },
+      {
+        question: 'Does an induction cooktop count as the fire element in Vastu?',
+        answer:
+          'In common Vastu practice, yes. Induction hobs, microwaves and ovens produce heat for cooking, so they are placed by the same rule as a gas stove: in the South-East part of the kitchen, with the cook facing East where possible.',
+      },
+      {
+        question: 'Can the sink and stove be on the same counter?',
+        answer:
+          'Yes, this is normal in straight and parallel kitchens. The common guidance is to keep clear counter space between them rather than placing them side by side; published guides suggest anything from about 2 to 5 feet. If space is tight, a fixed divider or a section of counter used for food preparation between them is the usual practical adjustment.',
       },
     ],
     content: `
-# Kitchen Vastu & Agni Element: Optimal Stove, Sink & Appliance Orientations
+# Kitchen Direction as per Vastu: Stove, Hob & Sink Placement Guide
 
-In Vedic architectural science, the kitchen houses the **Sacred Fire (Agni Devata)**, which directly influences family vitality, metabolic health, and financial liquidity. A kitchen aligned with natural thermodynamic laws ensures that food prepared within it radiates life-force energy (Prana).
-
----
-
-## What is the Best Direction for a Kitchen as per Vastu?
-> **Direct Answer:** The ideal location for a kitchen is the **South-East (Agneya)** corner of the house, governed by the Fire element. The second best alternative is the **North-West (Vayavya)** quadrant. The cook should always stand facing **East** while preparing food.
+Most people asking about kitchen direction as per Vastu need two answers: which part of the home the kitchen should be in, and where the stove, hob and sink go inside it. This guide answers both, zone by zone, and is honest about where Vastu guidance is traditional and where it is a modern convention.
 
 ---
 
-## 1. At a Glance: Ideal Kitchen Coordinates
-- **Primary Direction**: South-East (Agneya Zone — Pure Fire Element)
-- **Secondary Direction**: North-West (Vayu Zone — Air fuels Fire harmoniously)
-- **Forbidden Directions**: North-East (Ishan — Water-Fire catastrophe) and South-West (Earth)
-- **Cook Orientation**: Facing East while cooking ensures solar vitality absorption.
+## Which Direction Should a Kitchen Be in as per Vastu?
+> **Direct Answer:** As per Vastu, the kitchen should be in the **South-East (Agni) zone** of the home, the zone linked with fire. The **North-West** is the usual second choice. Inside the kitchen, place the **gas stove or hob in the South-East part of the room** so the cook **faces East**, keep the **sink towards the North or North-East**, and keep the stove and sink apart.
+
+**Our point of view:** In the Bengaluru apartments we see, the kitchen position is fixed by the builder and is often not in the South-East. Rebuilding a kitchen for Vastu alone is rarely worth the cost and disruption. The useful work happens inside the room: where the hob sits, which way the cook faces, and how far the sink is from the stove.
 
 ---
 
-## 2. Resolving the Universal Fire-Water Conflict
-In contemporary modular apartment kitchens, the cooking hob (Fire) and the wash sink (Water) are frequently installed along the same continuous countertop in close proximity.
-- **The Energetic Conflict**: Fire and Water in immediate contact generate subtle friction that manifests as family irritability, chronic digestive ailments, and sudden unexpected expenses.
-- **Non-Demolition Remedy**: Place an authentic natural green marble slab or wooden separator tile between the stove and the sink. The Wood/Green element acts as a natural buffer between Water and Fire.
+## 1. Kitchen Direction by Zone: What Vastu Says and What You Can Do
 
----
+Stand at the centre of your home (or flat), find North with a compass, and divide the plan into eight 45-degree sectors plus the centre. The sector holding most of the kitchen is its zone.
 
-## 3. Placement of Kitchen Appliances
-
-| Kitchen Appliance | Premier Auspicious Direction | Rationale |
+| Kitchen zone in the home | Traditional Vastu reading | What to adjust inside the kitchen (no civil work) |
 | :--- | :--- | :--- |
-| **Cooking Hob / Stove** | South-East corner | Harnesses pure Agni energy; cook faces East |
-| **Kitchen Sink & Dishwasher** | North-East or North | Flowing water belongs to the water sector |
-| **Refrigerator** | South-West, West, or North-West | Heavy mass stabilized; avoid North-East |
-| **Microwave & OTG** | South-East or South perimeter | Electrical heat aligns with the fire element |
-| **Drinking Water Filter / RO** | North-East or North quadrant | Pure water consumption channels clarity |
+| **South-East** | Preferred: the Agni (fire) zone | Keep the hob in the South-East part of the kitchen; cook facing East |
+| **North-West** | Accepted second choice | Hob in the South-East of the kitchen; avoid placing it in the far North-West corner of the room |
+| **East** | Commonly accepted | Hob towards the South-East of the kitchen; keep the East window clear for light |
+| **South** | Commonly accepted | Hob in the South-East part; cook facing East rather than South |
+| **West** | Neutral; practitioners differ | Hob in the South-East part; cook facing East or North |
+| **North** | Usually cautioned (water zone) | Keep the sink and water filter on the North side; move the hob as far South-East in the room as possible |
+| **North-East** | Strongly cautioned | Hob in the South-East of the kitchen; sink and water towards the North-East; keep the North-East part light and uncluttered |
+| **South-West** | Cautioned | Hob in the South-East of the kitchen; keep heavy storage on the South-West wall |
+| **Centre (Brahmasthan)** | Avoided in most guidance | Keep the centre of the home open; consult before any kitchen remodel here |
 
-To learn more about elemental balancing, read our [Toilet & Bathroom Non-Demolition Remedies](/blog/bathroom-toilet-vastu-remedies/) or consult our [Residential Vastu Hub](/vastu/residential/).
+The South-East preference is the most consistent rule across Vastu sources. The rest of the table reflects common modern practice, and consultants do not all agree on it. Use it to plan adjustments, not as a verdict on your home.
+
+**How to take the reading:** use a phone compass at the centre of the home, away from the fridge, steel counters and electrical panels, which can distort the reading. Take two or three readings and use the one that repeats.
+
+---
+
+## 2. Gas Stove Direction as per Vastu
+
+The gas stove direction question has two parts: **where the stove sits** and **which way the cook faces**.
+
+- **Stove position:** the South-East part of the kitchen, regardless of where the kitchen sits in the home.
+- **Gas cylinder:** usually kept in the South-East area too, but gas safety comes first. Follow your gas supplier's installation and ventilation instructions over any Vastu preference.
+- **Cooking direction:** use the table below.
+
+| Cook faces | Vastu view | Notes |
+| :--- | :--- | :--- |
+| **East** | Preferred | Classic placement: stove on the East wall in the South-East part of the room |
+| **North** | Accepted alternative | Common in apartments where the East wall holds the window or door |
+| **West** | Accepted in many guides | Use when East and North are not possible |
+| **South** | Generally avoided | First check whether the hob can move to another arm of the counter |
+
+---
+
+## 3. Hob Position as per Vastu: Built-in, Induction and Island Hobs
+
+Modern kitchens use built-in hobs, induction cooktops and island counters. The same fire rule applies to all of them.
+
+- **Built-in gas hob:** place the hob in the South-East section of the counter. On a long counter, the South-East end is the default.
+- **Induction cooktop:** treated as the fire element in common practice, so it follows the same South-East rule. A portable induction plate can be used from the South-East part of the counter.
+- **Island hob:** put the hob on the South-East side of the island and plan the cook's standing position so they face East or North.
+- **Chimney and exhaust:** these follow the hob. Plan the hob position first; ventilation and exhaust routing are practical decisions for your kitchen designer.
+- **Microwave and oven:** heat-producing appliances, usually grouped in the South or South-East part of the kitchen.
+
+---
+
+## 4. Vastu for Kitchen Sink and Stove: Keeping Fire and Water Apart
+
+Vastu treats the stove as fire and the sink as water. The common guidance is to keep them apart, not side by side and not directly facing each other across the kitchen.
+
+- **Sink position:** North or North-East part of the kitchen. The water filter or RO unit usually goes on the same side.
+- **Spacing:** published guides quote anywhere from about 2 to 5 feet of clear counter between the stove and the sink. There is no single standard figure, so plan as much separation as your layout allows.
+- **If they must sit close:** a section of counter used for chopping and preparation between them, or a fixed divider, is the usual practical adjustment.
+
+| Kitchen layout | Where the hob goes | Where the sink goes |
+| :--- | :--- | :--- |
+| **L-shaped** | South-East arm of the L | The other arm, towards North or North-East |
+| **Parallel / galley** | Counter on the South or East side, towards the South-East end | Opposite counter, offset so it does not directly face the hob |
+| **Straight (one wall)** | South-East end of the counter | North or North-East end, with preparation space between |
+| **U-shaped** | South-East arm | North or North-East arm |
+| **Island** | South-East side of the island or main counter | North or North-East wall counter |
+
+---
+
+## 5. Other Kitchen Appliances (Common Practice)
+
+| Appliance | Commonly suggested position | Reason given in Vastu practice |
+| :--- | :--- | :--- |
+| **Refrigerator** | South-West, West or North-West | Heavy appliance; kept out of the North-East |
+| **Microwave and oven** | South-East or South | Heat-producing, grouped with the hob |
+| **Water filter / RO** | North or North-East | Drinking water grouped with the water side |
+| **Dishwasher** | North or North-East, near the sink | Shares the sink's plumbing and water role |
+
+---
+
+## 6. What This Guide Does Not Claim
+
+- Vastu is a traditional design system. This guide does not claim that kitchen direction causes health, money or relationship outcomes.
+- Gas, electrical and plumbing safety rules come first. Do not move a gas line or burner position against your supplier's or electrician's advice.
+- Do not demolish or relocate a kitchen on the strength of one rule. If a renovation is already planned, that is the right time to review the layout with your architect.
+
+---
+
+## When a Kitchen Review Is Worth Booking
+
+If you are buying a flat, planning a modular kitchen, or renovating, a plan review before work starts is cheaper than changing a finished kitchen. Read the [Bangalore apartment pre-purchase checklist](/blog/bangalore-apartment-vastu-checklist-before-buying/) and the [main entrance Vastu guide](/blog/main-entrance-vastu-direction-padas-remedies/), see our [Residential Vastu consultation](/vastu/residential/), or book an on-site visit through [Bangalore Residential Vastu](/locations/bangalore/residential-vastu/). For bathroom placement questions, see [toilet and bathroom Vastu remedies](/blog/bathroom-toilet-vastu-remedies/).
     `,
   },
   {
